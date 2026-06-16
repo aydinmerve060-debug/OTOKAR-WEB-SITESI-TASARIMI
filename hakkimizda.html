@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otokar - Hakkımızda</title>
+    <!-- CSS dosyamızı bağlıyoruz -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Butonun header içinde düzgün durması için */
+        #mod-butonu {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+            cursor: pointer;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin-left: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="ust-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header class="header-alani">
+        <div class="logo">
+            <span class="logo-sembol">◆</span>
+            <div class="logo-metin">
+                <span class="logo-ust">OTOKAR</span>
+                <span class="logo-alt">ŞİRKETİ</span>
+            </div>
+        </div>
+        <nav class="nav-menyu">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html" class="active">Hakkımızda</a></li>
+                <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                <li><a href="kurumsal.html">Kurumsal</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <!-- Karanlık Mod Butonu eklendi -->
+            <button id="mod-butonu" onclick="moduDegistir()">🌙</button>
+            <div class="hamburger" onclick="menuGoster()">
+                &#9776;
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-alani"
+        style="background: linear-gradient(rgba(0, 45, 98, 0.3), rgba(0, 45, 98, 0.4)), url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;">
+        <div class="hero-icerik">
+            <h1>Hakkımızda</h1>
+            <p>1963'ten beri Türkiye'nin otomotiv ve savunma sanayiindeki yerli gücü.</p>
+        </div>
+    </section>
+
+    <main class="ana-icerik">
+
+        <section class="metin-bolumu" style="max-width: 900px; margin: 0 auto; text-align: left; padding: 20px 0;">
+            <h2>Biz Kimiz?</h2>
+            <p style="margin-top: 15px; line-height: 1.8; color: #555; font-size: 1.05rem;">
+                Otokar, kendi teknoloji, tasarım ve uygulamaları ile müşterilerinin ihtiyaçlarına uygun özel çözümler
+                sunmaktadır.
+                Sakarya Arifiye'deki 552 bin metrekarelik alana kurulu fabrikamızda, toplu taşıma ve savunma sanayiinde
+                Türkiye'nin lider markası olarak faaliyet gösteriyoruz.
+                Milli imkanları en üst düzeyde kullanarak küresel pazarda ülkemizi gururla temsil ediyoruz.
+            </p>
+
+            <div class="kart-izgara"
+                style="margin-top: 40px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <div class="kart" style="text-align: center;">
+                    <div class="kart-ikon" style="font-size: 2.5rem; margin-bottom: 10px;">👁️‍🗨️</div>
+                    <h3>Vizyonumuz</h3>
+                    <p>Küresel pazarda kendi teknolojimizle rekabetçi ürünler sunarak otomotiv ve savunma sanayiinde
+                        dünya çapında tanınan bir marka olmak.</p>
+                </div>
+                <div class="kart" style="text-align: center;">
+                    <div class="kart-ikon" style="font-size: 2.5rem; margin-bottom: 10px;">🎯</div>
+                    <h3>Misyonumuz</h3>
+                    <p>Milli sanayinin gelişimine öncülük ederek, paydaşlarımıza en güvenilir, inovatif, çevre dostu ve
+                        yüksek teknolojili araçları sunmak.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-alani">
+        <div class="footer-icerik">
+            <div class="footer-blok">
+                <h3>OTOKAR A.Ş.</h3>
+                <p>Yenilikçi çözümlerimizle işinizi büyütüyor, geleceğe birlikte yön veriyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#">f</a>
+                    <a href="#">t</a>
+                    <a href="#">in</a>
+                    <a href="#">📸</a>
+                </div>
+            </div>
+            <div class="footer-blok">
+                <h3>HIZLI LİNKLER</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                    <li><a href="kurumsal.html">Kurumsal</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>HİZMETLERİMİZ</h3>
+                <ul>
+                    <li><a href="urunler.html">Toplu Taşımacılık ve Ticari Araçlar</a></li>
+                    <li><a href="urunler.html">Savunma Sanayii</a></li>
+                    <li><a href="urunler.html">Satış Sonrası Hizmetler</a></li>
+                    <li><a href="urunler.html">Treyler ve Üstyapı</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>İLETİŞİM</h3>
+                <p>📞 +90 264 229 22 44</p>
+                <p>📧 info@otokar.com.tr</p>
+                <p>📍 Arifiye, Sakarya / Türkiye</p>
+            </div>
+        </div>
+        <div class="footer-alt">
+            <p>&copy; 2026 Otokar Proje Ödevi. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+
+        if (localStorage.getItem('mod') === 'karanlik') {
+            document.body.classList.add('karanlik-mod');
+            document.getElementById('mod-butonu').innerText = '☀️';
+        }
+        function moduDegistir() {
+            document.body.classList.toggle('karanlik-mod');
+            const buton = document.getElementById('mod-butonu');
+            if (document.body.classList.contains('karanlik-mod')) {
+                localStorage.setItem('mod', 'karanlik');
+                buton.innerText = '☀️';
+            } else {
+                localStorage.setItem('mod', 'aydinlik');
+                buton.innerText = '🌙';
+            }
+        }
+    </script>
+</body>
+
+</html>

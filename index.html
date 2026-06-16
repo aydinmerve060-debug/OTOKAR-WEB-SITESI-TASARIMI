@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otokar - Geleceği Birlikte Tasarlıyoruz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body.karanlik-mod {
+            background-color: #121212 !important;
+            color: #e0e0e0 !important;
+        }
+
+        body.karanlik-mod .kart {
+            background-color: #1e1e1e !important;
+            border: 1px solid #333 !important;
+        }
+
+        body.karanlik-mod h1,
+        body.karanlik-mod h2,
+        body.karanlik-mod h3 {
+            color: #81d4fa !important;
+        }
+
+        body.karanlik-mod p,
+        body.karanlik-mod .sayac-metin {
+            color: #ccc !important;
+        }
+
+        body.karanlik-mod .sayac-kutu {
+            background-color: #1e1e1e !important;
+            border: 1px solid #333 !important;
+        }
+
+
+        #mod-butonu {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+            cursor: pointer;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin-left: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="ust-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header class="header-alani">
+        <div class="logo">
+            <span class="logo-sembol">◆</span>
+            <div class="logo-metin">
+                <span class="logo-ust">OTOKAR</span>
+                <span class="logo-alt">ŞİRKETİ</span>
+            </div>
+        </div>
+        <nav class="nav-menyu">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                <li><a href="kurumsal.html">Kurumsal</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <button id="mod-butonu" onclick="moduDegistir()">🌙</button>
+
+            <div class="hamburger" onclick="menuGoster()">
+                &#9776;
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-alani"
+        style="background: linear-gradient(rgba(0, 45, 98, 0.3), rgba(0, 45, 98, 0.4)), url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;">
+        <div class="hero-icerik">
+            <h1>Geleceği Birlikte Tasarlıyoruz</h1>
+            <p>Yenilikçi çözümlerimiz ve güçlü ekibimizle işinizi bir adım öteye taşıyoruz.</p>
+            <a href="urunler.html" class="hero-btn">Daha Fazla Bilgi <span class="arti">+</span></a>
+        </div>
+    </section>
+
+    <main class="ana-icerik">
+        <section class="hizmetler-section">
+            <h2>Hizmetlerimiz</h2>
+            <p class="alt-baslik">İşinizi büyütmeniz için ihtiyaç duyduğunuz çözümleri profesyonel ekibimizle sunuyoruz.
+            </p>
+            <div class="kart-izgara">
+                <div class="kart">
+                    <div class="kart-ikon">🚌</div>
+                    <h3>Toplu Taşıma</h3>
+                    <p>Modern, çevre dostu ve mobil uyumlu şehir içi otobüsler tasarlıyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Detaylar &rarr;</a>
+                </div>
+                <div class="kart">
+                    <div class="kart-ikon">&lt;/&gt;</div>
+                    <h3>Savunma Sanayii</h3>
+                    <p>İhtiyacınıza özel zırhlı araç ve web tabanlı askeri teknolojiler geliştiriyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Detaylar &rarr;</a>
+                </div>
+                <div class="kart">
+                    <div class="kart-ikon">📊</div>
+                    <h3>Global Pazarlama</h3>
+                    <p>Markanızı dünya devleri ligine taşıyacak stratejik çözümler sunuyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Detaylar &rarr;</a>
+                </div>
+                <div class="kart">
+                    <div class="kart-ikon">👥</div>
+                    <h3>Danışmanlık</h3>
+                    <p>Uzman ekibimizle işinizi büyütecek kurumsal danışmanlık sağlıyoruz.</p>
+                    <a href="urunler.html" class="kart-link">Detaylar &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="sayac-section">
+            <div class="sayac-kutu"><span class="sayac-sayi">😊 250+</span><span class="sayac-metin">Mutlu
+                    Müşteri</span></div>
+            <div class="sayac-kutu"><span class="sayac-sayi">✓ 120+</span><span class="sayac-metin">Tamamlanan
+                    Proje</span></div>
+            <div class="sayac-kutu"><span class="sayac-sayi">👨‍💻 15+</span><span class="sayac-metin">Uzman
+                    Çalışan</span></div>
+            <div class="sayac-kutu"><span class="sayac-sayi">🏛️ 8</span><span class="sayac-metin">Yıllık Deneyim</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-alani">
+        <div class="footer-icerik">
+            <div class="footer-blok">
+                <h3>OTOKAR A.Ş.</h3>
+                <p>Yenilikçi çözümlerimizle işinizi büyütüyor, geleceğe birlikte yön veriyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#">f</a> <a href="#">t</a> <a href="#">in</a> <a href="#">📸</a>
+                </div>
+            </div>
+            <div class="footer-blok">
+                <h3>HIZLI LİNKLER</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                    <li><a href="kurumsal.html">Kurumsal</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>HİZMETLERİMİZ</h3>
+                <ul>
+                    <li><a href="urunler.html">Toplu Taşımacılık ve Ticari Araçlar</a></li>
+                    <li><a href="urunler.html">Savunma Sanayii</a></li>
+                    <li><a href="urunler.html">Satış Sonrası Hizmetler</a></li>
+                    <li><a href="urunler.html">Treyler ve Üstyapı</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>İLETİŞİM</h3>
+                <p>📞 +90 264 229 22 44</p>
+                <p>📧 info@otokar.com.tr</p>
+                <p>📍 Arifiye, Sakarya / Türkiye</p>
+            </div>
+        </div>
+        <div class="footer-alt">
+            <p>&copy; 2026 Otokar Proje Ödevi. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+
+        if (localStorage.getItem('mod') === 'karanlik') {
+            document.body.classList.add('karanlik-mod');
+            document.getElementById('mod-butonu').innerText = '☀️';
+        }
+        function moduDegistir() {
+            document.body.classList.toggle('karanlik-mod');
+            const buton = document.getElementById('mod-butonu');
+            if (document.body.classList.contains('karanlik-mod')) {
+                localStorage.setItem('mod', 'karanlik');
+                buton.innerText = '☀️';
+            } else {
+                localStorage.setItem('mod', 'aydinlik');
+                buton.innerText = '🌙';
+            }
+        }
+    </script>
+</body>
+
+</html>

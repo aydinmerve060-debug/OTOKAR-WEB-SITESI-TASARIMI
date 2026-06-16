@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otokar - Ürünler ve Hizmetler</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .kart-resim {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 8px 8px 0 0;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .kart {
+            padding: 0 0 20px 0 !important;
+            overflow: hidden;
+            background: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .kart h3,
+        .kart p {
+            padding: 0 20px;
+        }
+
+        #mod-butonu {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+            cursor: pointer;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin-left: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="ust-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header class="header-alani">
+        <div class="logo">
+            <span class="logo-sembol">◆</span>
+            <div class="logo-metin">
+                <span class="logo-ust">OTOKAR</span>
+                <span class="logo-alt">ŞİRKETİ</span>
+            </div>
+        </div>
+        <nav class="nav-menyu">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="urunler.html" class="active">Ürünler / Hizmetler</a></li>
+                <li><a href="kurumsal.html">Kurumsal</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <button id="mod-butonu" onclick="moduDegistir()">🌙</button>
+            <div class="hamburger" onclick="menuGoster()">
+                &#9776;
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-alani"
+        style="background: linear-gradient(rgba(0, 45, 98, 0.35), rgba(0, 45, 98, 0.45)), url('https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRc7UAx0LV5VaOrNm-73dI6RbnoU3sxgNe7GtBkQ2FaEvU1WDyM_sWtm33CagIl5G5B0AlIfYB1rkuu9eE') no-repeat center center/cover;">
+        <div class="hero-icerik">
+            <h1>Ürünlerimiz & Hizmetlerimiz</h1>
+            <p>Yüksek teknoloji ile üretilen askeri zırhlı araçlar ve modern toplu taşıma çözümleri.</p>
+        </div>
+    </section>
+
+    <main class="ana-icerik">
+        <section class="hizmetler-section">
+            <h2>Ürün Yelpazemiz</h2>
+            <p class="alt-baslik">Türkiye'nin gururu olan yerli ve milli savunma ve ulaşım teknolojileri.</p>
+
+            <div class="kart-izgara" style="margin-top: 30px;">
+                <div class="kart">
+                    <img src="https://preview.free3d.com/img/2014/03/2397160841465037955/ki1n49vs.jpg"
+                        alt="Altay Ana Muharebe Tankı" class="kart-resim">
+                    <h3>ALTAY Ana Muharebe Tankı</h3>
+                    <p>Türkiye'nin modern ana muharebe tankı projesi. Üstün ateş gücü, yüksek beka kabiliyeti ve
+                        gelişmiş zırh teknolojisi.</p>
+                </div>
+                <div class="kart">
+                    <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRINDxN8bFqTSSZ5PHwf6n3yBWkgDwX2U04Rd6QIR4BjJsJcN4KBbfO6ePs5umpO7i9k10WoL5S0xeUMv4"
+                        alt="Otokar Arma Taktik Zırhlı Araç" class="kart-resim">
+                    <h3>ARMA 8x8 / 6x6</h3>
+                    <p>Yüksek taktik ve teknik özelliklere sahip modüler tekerlekli zırhlı araç. Farklı görevlere uygun
+                        esnek altyapı.</p>
+                </div>
+                <div class="kart">
+                    <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQ9RJfAe4bHHlB1pZEauWztfojr7_NhIxWM5VE6l8Q60napMQTZYTeAvwZb4rXaFqutYTx0B-xtC81njXA"
+                        alt="Otokar Cobra II Zırhlı Araç" class="kart-resim">
+                    <h3>COBRA II Zırhlı Araç</h3>
+                    <p>Sınıfının en yüksek balistik ve mayın korumasına sahip, her türlü arazi şartında üstün hareket
+                        kabiliyetli taktik araç.</p>
+                </div>
+                <div class="kart">
+                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=600"
+                        alt="Otokar Otobüs" class="kart-resim">
+                    <h3>Elektrikli & CNG Otobüsler</h3>
+                    <p>Şehir içi ulaşıma can veren e-KENT ve kent içi çevre dostu alternatif yakıtlı modern toplu taşıma
+                        filoları.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-alani">
+        <div class="footer-icerik">
+            <div class="footer-blok">
+                <h3>OTOKAR A.Ş.</h3>
+                <p>Yenilikçi çözümlerimizle işinizi büyütüyor, geleceğe birlikte yön veriyoruz.</p>
+            </div>
+            <div class="footer-blok">
+                <h3>HIZLI LİNKLER</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                    <li><a href="kurumsal.html">Kurumsal</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>HİZMETLERİMİZ</h3>
+                <ul>
+                    <li><a href="urunler.html">Toplu Taşımacılık ve Ticari Araçlar</a></li>
+                    <li><a href="urunler.html">Savunma Sanayii</a></li>
+                    <li><a href="urunler.html">Satış Sonrası Hizmetler</a></li>
+                    <li><a href="urunler.html">Treyler ve Üstyapı</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>İLETİŞİM</h3>
+                <p>📞 +90 264 229 22 44</p>
+                <p>📧 info@otokar.com.tr</p>
+                <p>📍 Arifiye, Sakarya / Türkiye</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+
+        if (localStorage.getItem('mod') === 'karanlik') {
+            document.body.classList.add('karanlik-mod');
+            document.getElementById('mod-butonu').innerText = '☀️';
+        }
+        function moduDegistir() {
+            document.body.classList.toggle('karanlik-mod');
+            const buton = document.getElementById('mod-butonu');
+            if (document.body.classList.contains('karanlik-mod')) {
+                localStorage.setItem('mod', 'karanlik');
+                buton.innerText = '☀️';
+            } else {
+                localStorage.setItem('mod', 'aydinlik');
+                buton.innerText = '🌙';
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otokar - Kurumsal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .kurumsal-kapsayici {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        .kurumsal-blok {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+            border-left: 5px solid #002d62;
+        }
+
+        .kurumsal-blok h3 {
+            color: #002d62;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .degerler-listesi {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .deger-kutu {
+            background: #f4f7fa;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: bold;
+            color: #333;
+            border: 1px solid #e2e8f0;
+        }
+
+        #mod-butonu {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+            cursor: pointer;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin-left: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="ust-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header class="header-alani">
+        <div class="logo">
+            <span class="logo-sembol">◆</span>
+            <div class="logo-metin">
+                <span class="logo-ust">OTOKAR</span>
+                <span class="logo-alt">ŞİRKETİ</span>
+            </div>
+        </div>
+        <nav class="nav-menyu">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                <li><a href="kurumsal.html" class="active">Kurumsal</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <button id="mod-butonu" onclick="moduDegistir()">🌙</button>
+            <div class="hamburger" onclick="menuGoster()">
+                &#9776;
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-alani"
+        style="background: linear-gradient(rgba(0, 45, 98, 0.45), rgba(0, 45, 98, 0.55)), url('https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQ9RJfAe4bHHlB1pZEauWztfojr7_NhIxWM5VE6l8Q60napMQTZYTeAvwZb4rXaFqutYTx0B-xtC81njXA') no-repeat center center/cover;">
+        <div class="hero-icerik">
+            <h1>Kurumsal Değerlerimiz</h1>
+            <p>Sürdürülebilir büyüme, yerli üretim vizyonu ve küresel yönetim standartları.</p>
+        </div>
+    </section>
+
+    <main class="ana-icerik">
+        <div class="kurumsal-kapsayici">
+
+            <div class="kurumsal-blok">
+                <h3>Vizyonumuz & Misyonumuz</h3>
+                <p><strong>Vizyon:</strong> Savunma sanayii ve ticari araç segmentinde, kendi teknolojisini geliştirerek
+                    küresel pazarda ilk akla gelen, öncü ve güvenilir bir dünya markası olmak.</p>
+                <p style="margin-top: 15px;"><strong>Misyon:</strong> Müşteri odaklı toplu taşıma ve savunma sanayii
+                    çözümleri sunarak; operasyonel mükemmellik, yerli ar-ge gücü ve nitelikli insan kaynağı ile
+                    paydaşlarına en yüksek değeri sağlamak.</p>
+            </div>
+
+            <div class="kurumsal-blok">
+                <h3>Kalite ve Yönetim Politikası</h3>
+                <p>Üretimimizin her aşamasında uluslararası askeri ve sivil standartlara (ISO 9001, AQAP) tam uyum
+                    sağlıyoruz. Amacımız, sıfır hata hedefi ile en zorlu arazi ve şehir şartlarında bile yarı yolda
+                    bırakmayacak güvenilirlikte araçlar inşa etmektir.</p>
+            </div>
+
+            <div class="kurumsal-blok">
+                <h3>Temel Değerlerimiz</h3>
+                <p>Bizi biz yapan, aldığımız her stratejik karara yön veren sarsılmaz ilkelerimiz:</p>
+                <div class="degerler-listesi">
+                    <div class="deger-kutu">🛡️ Yenilikçilik & Ar-Ge</div>
+                    <div class="deger-kutu">🤝 Müşteri Odaklılık</div>
+                    <div class="deger-kutu">🌍 Çevreye Duyarlılık</div>
+                    <div class="deger-kutu">💪 Güvenilirlik & Dürüstlük</div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer-alani">
+        <div class="footer-icerik">
+            <div class="footer-blok">
+                <h3>OTOKAR A.Ş.</h3>
+                <p>Yenilikçi çözümlerimizle işinizi büyütüyor, geleceğe birlikte yön veriyoruz.</p>
+                <div class="sosyal-medya">
+                    <a href="#">f</a> <a href="#">t</a> <a href="#">in</a> <a href="#">📸</a>
+                </div>
+            </div>
+            <div class="footer-blok">
+                <h3>HIZLI LİNKLER</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                    <li><a href="kurumsal.html">Kurumsal</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>HİZMETLERİMİZ</h3>
+                <ul>
+                    <li><a href="urunler.html">Toplu Taşımacılık ve Ticari Araçlar</a></li>
+                    <li><a href="urunler.html">Savunma Sanayii</a></li>
+                    <li><a href="urunler.html">Satış Sonrası Hizmetler</a></li>
+                    <li><a href="urunler.html">Treyler ve Üstyapı</a></li>
+                </ul>
+            </div>
+            <div class="footer-blok">
+                <h3>İLETİŞİM</h3>
+                <p>📞 +90 264 229 22 44</p>
+                <p>📧 info@otokar.com.tr</p>
+                <p>📍 Arifiye, Sakarya / Türkiye</p>
+            </div>
+        </div>
+        <div class="footer-alt">
+            <p>&copy; 2026 Otokar Proje Ödevi. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        if (localStorage.getItem('mod') === 'karanlik') {
+            document.body.classList.add('karanlik-mod');
+            document.getElementById('mod-butonu').innerText = '☀️';
+        }
+        function moduDegistir() {
+            document.body.classList.toggle('karanlik-mod');
+            const buton = document.getElementById('mod-butonu');
+            if (document.body.classList.contains('karanlik-mod')) {
+                localStorage.setItem('mod', 'karanlik');
+                buton.innerText = '☀️';
+            } else {
+                localStorage.setItem('mod', 'aydinlik');
+                buton.innerText = '🌙';
+            }
+        }
+    </script>
+</body>
+
+</html>
